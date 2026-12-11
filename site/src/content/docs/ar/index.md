@@ -6,11 +6,8 @@ hero:
   title: "تهذيب الاحكام في شرح المقنعه للشيخ المفيد رضوان الله عليه المجلد 1"
   tagline: "409 فصلاً · 4111 صفحة طباعية · 0 حاشية"
   actions:
-    - text: تنزيل EPUB
-      link: https://github.com/OpenShiaLib/tahdhib-al-ahkam/releases/latest/download/tahdhib-al-ahkam-ar.epub
-      icon: download
-    - text: تنزيل PDF
-      link: https://github.com/OpenShiaLib/tahdhib-al-ahkam/releases/latest/download/tahdhib-al-ahkam-ar.pdf
+    - text: تنزيل المجلدات (ZIP)
+      link: https://github.com/OpenShiaLib/tahdhib-al-ahkam/releases/latest/download/tahdhib-al-ahkam-ar-volumes.zip
       icon: download
 ---
 
